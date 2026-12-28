@@ -274,3 +274,7 @@ RHCSA (EX200) Candidate · AWS · Azure · RHEL 9
 ## License
 
 MIT — open source, free to use and modify.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
